@@ -64,7 +64,8 @@
     "labels": {
       "NGI Long read": "Collaborative",
       "National Genomics Infrastructure": "Service",
-      "NGI Stockholm (Genomics Applications)": "Collaborative"
+      "NGI Stockholm (Genomics Applications)": "Collaborative",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -76,13 +77,125 @@
     },
     "xrefs": [
       {
+        "db": "pmc",
+        "key": "PMC13644222"
+      },
+      {
         "db": "pii",
         "key": "10.1186/s13072-026-00703-z"
       }
     ],
     "notes": [],
     "created": "2026-10-07T11:52:08.734Z",
-    "modified": "2026-10-07T11:52:08.888Z",
+    "modified": "2026-11-30T10:21:48.853Z",
+    "is_collab": true,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "49030089ac5e463a815a0459fdcfe9a2",
+    "doi": "10.1038/s41437-026-00830-z",
+    "pmid": "41840191",
+    "title": "Paralog-aware assembly and filtering strategies reveal minimal nucleotide variation on the macro germline-restricted chromosome of the zebra finch.",
+    "abstract": "The germline-restricted chromosome (GRC) of passerines is a remarkable tissue-specific chromosome that accumulated paralogs of genes from the regular \"A chromosomes\" over millions of years, often amplified into dozens of gene copies. In addition to its repetitive content, typically uniparental inheritance, and lack of recombination, the GRC resembles non-recombining sex chromosomes and some B chromosomes, for all of which assembly and single-nucleotide polymorphisms (SNPs) calling are difficult. Here, we first show that much of the Australian zebra finch macro-GRC can be assembled using accurate long reads. We then describe a paralog-aware Snakemake pipeline, ParaVar, to map short reads from the GRC to retrieve GRC regions suitable for haplotype-based analysis. ParaVar reliably calls hundreds of SNPs across the GRC, thereby providing an estimate of nucleotide diversity on the highly repetitive zebra finch macro-GRC. Our results show significantly lower nucleotide diversity (20- to 50-fold lower) on the GRC compared to the mitogenome and autosomes, and a strong phylogenetic discordance between the GRC and the mitochondrial genome. Beyond the contribution of background selection, our results suggest that a single GRC haplotype recently spread through the populations while jumping across matrilines via occasional paternal inheritance. We anticipate that our paralog-aware pipeline will be useful for SNP calling and population genetics analyses of repetitive GRCs, sex chromosomes, and B chromosomes.",
+    "published": "2026-08-00",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Augustin",
+        "family": "Chen",
+        "initials": "A",
+        "orcid": "0000-0002-2016-3048",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/2db30961a7d74af8992748220415b643.json"
+        }
+      },
+      {
+        "given": "Francisco J",
+        "family": "Ruiz-Ruano",
+        "initials": "FJ",
+        "orcid": "0000-0002-5391-301X",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/c37ccedb49884e27aeffed3b49085ddf.json"
+        }
+      },
+      {
+        "given": "Orlando",
+        "family": "Contreras-López",
+        "initials": "O",
+        "orcid": "0000-0002-4048-6637",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/7b2d9f2bfc8843d4a2f75eae2cbe76a4.json"
+        }
+      },
+      {
+        "given": "Simone",
+        "family": "Fouché",
+        "initials": "S",
+        "orcid": "0000-0003-0601-6073",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/6b5335a456624aaeac268a1489c00b1f.json"
+        }
+      },
+      {
+        "given": "Alexander",
+        "family": "Suh",
+        "initials": "A",
+        "orcid": "0000-0002-2411-4454",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/af91cebf5fa04abb9656aaf9123ad53b.json"
+        }
+      },
+      {
+        "given": "Yifan",
+        "family": "Pei",
+        "initials": "Y",
+        "orcid": "0000-0002-8979-9992",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/4e39e1313d894596a6c4ed949e43e019.json"
+        }
+      }
+    ],
+    "journal": {
+      "title": "Heredity (Edinb)",
+      "volume": "135",
+      "issue": "8",
+      "issn": "1365-2540",
+      "issn-l": "0018-067X",
+      "pages": "571-581"
+    },
+    "labels": {
+      "National Genomics Infrastructure": "Service",
+      "NGI Stockholm (Genomics Production)": "Service",
+      "NGI Stockholm (Genomics Applications)": "Collaborative",
+      "NGI Long read": "Service",
+      "NGI Uppsala (Uppsala Genome Center)": "Service",
+      "Bioinformatics (NBIS)": "Service",
+      "Bioinformatics Long-term Support WABI": null,
+      "Bioinformatics Support, Infrastructure and Training": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/49030089ac5e463a815a0459fdcfe9a2.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/49030089ac5e463a815a0459fdcfe9a2"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13545277"
+      },
+      {
+        "db": "pii",
+        "key": "10.1038/s41437-026-00830-z"
+      }
+    ],
+    "notes": [],
+    "created": "2026-03-23T15:23:33.935Z",
+    "modified": "2026-11-30T10:28:16.950Z",
     "is_collab": true,
     "is_tech_dev": false
   },
@@ -219,6 +332,144 @@
   },
   {
     "entity": "publication",
+    "iuid": "20af1880766c43ec92b67618ebf96e75",
+    "doi": "10.1111/all.70209",
+    "pmid": "41498390",
+    "title": "Single-Cell Omics Analysis of Human Basophils Reveals Two Transcriptionally Distinct Populations.",
+    "abstract": "Basophils are implicated in various diseases including allergies, but a comprehensive single-cell characterization of human basophils has yet to be performed. Here, we aimed to generate a single-cell omics-based reference resource of circulating human basophils, integrating transcriptomic and large-scale immunoprofiling data. We also sought to investigate basophil heterogeneity at the molecular level.\n\nCirculating basophils were analyzed using cellular indexing of transcriptomes and epitopes by sequencing (CITE-seq). Both short- and long-read single-cell RNA-sequencing platforms were used to capture the transcriptomic data.\n\nCITE-seq enabled accurate identification and profiling of side scatterlow lineage- CCR3+ FcεRI+ basophils. Short-read single-cell RNA-sequencing data revealed two previously unresolved basophil populations, defined by 66 differentially expressed genes and reproducibly identified across donors. Despite the transcriptional differences, the populations displayed similar immunophenotypes based on more than 100 investigated cell surface markers. Long-read single-cell RNA-sequencing analysis confirmed the existence of the two populations and provided further insights into their gene expression profiles.\n\nWe present a multimodal single-cell resource that defines two novel transcriptionally distinct basophil populations. This resource, accessible through a user-friendly web interface, constitutes a cellular and molecular reference map for future studies of basophils in health and disease.",
+    "published": "2026-06-00",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Sofia",
+        "family": "Papavasileiou",
+        "initials": "S",
+        "orcid": "0000-0002-4066-5715",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/79bdcde693814787b551baca99852eb7.json"
+        }
+      },
+      {
+        "given": "Jiezhen",
+        "family": "Mo",
+        "initials": "J"
+      },
+      {
+        "given": "Daryl",
+        "family": "Boey",
+        "initials": "D"
+      },
+      {
+        "given": "Chenyan",
+        "family": "Wu",
+        "initials": "C"
+      },
+      {
+        "given": "Magnus",
+        "family": "Tronstad",
+        "initials": "M"
+      },
+      {
+        "given": "Lucille",
+        "family": "Margerie",
+        "initials": "L",
+        "orcid": "0000-0001-9537-1231",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/d5acd66266474d168d31cc60aa92294a.json"
+        }
+      },
+      {
+        "given": "Remi-André",
+        "family": "Olsen",
+        "initials": "RA"
+      },
+      {
+        "given": "Jörg A",
+        "family": "Bachmann",
+        "initials": "JA"
+      },
+      {
+        "given": "Jing Hui",
+        "family": "Low",
+        "initials": "JH"
+      },
+      {
+        "given": "Jocelyn",
+        "family": "Ong",
+        "initials": "J"
+      },
+      {
+        "given": "Lars Heede",
+        "family": "Blom",
+        "initials": "LH",
+        "orcid": "0000-0003-2027-727X",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/1a5bcf890d60428b9e6569c0d435c08d.json"
+        }
+      },
+      {
+        "given": "Anand Kumar",
+        "family": "Andiappan",
+        "initials": "AK"
+      },
+      {
+        "given": "Gunnar",
+        "family": "Nilsson",
+        "initials": "G",
+        "orcid": "0000-0001-6795-5512",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/258ef97611dd4441a38e1baf2b517ecd.json"
+        }
+      },
+      {
+        "given": "Joakim S",
+        "family": "Dahlin",
+        "initials": "JS",
+        "orcid": "0000-0003-3007-9875",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/3d022071f86a451aba84b18fb0774461.json"
+        }
+      }
+    ],
+    "journal": {
+      "title": "Allergy",
+      "volume": "81",
+      "issue": "6",
+      "issn": "1398-9995",
+      "issn-l": "0105-4538",
+      "pages": "2059-2068"
+    },
+    "labels": {
+      "National Genomics Infrastructure": "Service",
+      "NGI Stockholm (Genomics Production)": "Service",
+      "NGI Stockholm (Genomics Applications)": "Collaborative",
+      "NGI Single cell": "Collaborative",
+      "NGI Short read": "Service",
+      "NGI Long read": "Collaborative",
+      "Bioinformatics Support for Computational Resources": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/20af1880766c43ec92b67618ebf96e75.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/20af1880766c43ec92b67618ebf96e75"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13256280"
+      }
+    ],
+    "notes": [],
+    "created": "2026-01-08T07:58:10.538Z",
+    "modified": "2026-11-30T10:30:14.388Z",
+    "is_collab": true,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
     "iuid": "6f6a5bd19f4d4a459ee0ff3a82fc3eef",
     "doi": "10.3390/life16060874",
     "pmid": "42355402",
@@ -300,7 +551,8 @@
       "NGI Short read": "Service",
       "NGI Stockholm (Genomics Applications)": "Collaborative",
       "NGI Other": "Service",
-      "National Genomics Infrastructure": "Service"
+      "National Genomics Infrastructure": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -312,114 +564,17 @@
     },
     "xrefs": [
       {
-        "db": "pii",
-        "key": "life16060874"
-      },
-      {
         "db": "pmc",
         "key": "PMC13301505"
+      },
+      {
+        "db": "pii",
+        "key": "life16060874"
       }
     ],
     "notes": [],
     "created": "2026-07-14T17:34:48.527Z",
-    "modified": "2026-07-14T17:34:48.921Z",
-    "is_collab": true,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "49030089ac5e463a815a0459fdcfe9a2",
-    "doi": "10.1038/s41437-026-00830-z",
-    "pmid": "41840191",
-    "title": "Paralog-aware assembly and filtering strategies reveal minimal nucleotide variation on the macro germline-restricted chromosome of the zebra finch.",
-    "abstract": "The germline-restricted chromosome (GRC) of passerines is a remarkable tissue-specific chromosome that accumulated paralogs of genes from the regular \"A chromosomes\" over millions of years, often amplified into dozens of gene copies. In addition to its repetitive content, typically uniparental inheritance, and lack of recombination, the GRC resembles non-recombining sex chromosomes and some B chromosomes, for all of which assembly and single-nucleotide polymorphisms (SNPs) calling are difficult. Here, we first show that much of the Australian zebra finch macro-GRC can be assembled using accurate long reads. We then describe a paralog-aware Snakemake pipeline, ParaVar, to map short reads from the GRC to retrieve GRC regions suitable for haplotype-based analysis. ParaVar reliably calls hundreds of SNPs across the GRC, thereby providing an estimate of nucleotide diversity on the highly repetitive zebra finch macro-GRC. Our results show significantly lower nucleotide diversity (20- to 50-fold lower) on the GRC compared to the mitogenome and autosomes, and a strong phylogenetic discordance between the GRC and the mitochondrial genome. Beyond the contribution of background selection, our results suggest that a single GRC haplotype recently spread through the populations while jumping across matrilines via occasional paternal inheritance. We anticipate that our paralog-aware pipeline will be useful for SNP calling and population genetics analyses of repetitive GRCs, sex chromosomes, and B chromosomes.",
-    "published": "2026-03-16",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Augustin",
-        "family": "Chen",
-        "initials": "A",
-        "orcid": "0000-0002-2016-3048",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/2db30961a7d74af8992748220415b643.json"
-        }
-      },
-      {
-        "given": "Francisco J",
-        "family": "Ruiz-Ruano",
-        "initials": "FJ",
-        "orcid": "0000-0002-5391-301X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/c37ccedb49884e27aeffed3b49085ddf.json"
-        }
-      },
-      {
-        "given": "Orlando",
-        "family": "Contreras-López",
-        "initials": "O",
-        "orcid": "0000-0002-4048-6637",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/7b2d9f2bfc8843d4a2f75eae2cbe76a4.json"
-        }
-      },
-      {
-        "given": "Simone",
-        "family": "Fouché",
-        "initials": "S",
-        "orcid": "0000-0003-0601-6073",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/6b5335a456624aaeac268a1489c00b1f.json"
-        }
-      },
-      {
-        "given": "Alexander",
-        "family": "Suh",
-        "initials": "A",
-        "orcid": "0000-0002-2411-4454",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/af91cebf5fa04abb9656aaf9123ad53b.json"
-        }
-      },
-      {
-        "given": "Yifan",
-        "family": "Pei",
-        "initials": "Y",
-        "orcid": "0000-0002-8979-9992",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/4e39e1313d894596a6c4ed949e43e019.json"
-        }
-      }
-    ],
-    "journal": {
-      "title": "Heredity (Edinb)",
-      "issn": "1365-2540",
-      "issn-l": "0018-067X"
-    },
-    "labels": {
-      "National Genomics Infrastructure": "Service",
-      "NGI Stockholm (Genomics Production)": "Service",
-      "NGI Stockholm (Genomics Applications)": "Collaborative",
-      "NGI Long read": "Service",
-      "NGI Uppsala (Uppsala Genome Center)": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/49030089ac5e463a815a0459fdcfe9a2.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/49030089ac5e463a815a0459fdcfe9a2"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pii",
-        "key": "10.1038/s41437-026-00830-z"
-      }
-    ],
-    "notes": [],
-    "created": "2026-03-23T15:23:33.935Z",
-    "modified": "2026-08-12T15:17:48.266Z",
+    "modified": "2026-11-30T10:25:29.991Z",
     "is_collab": true,
     "is_tech_dev": false
   },
@@ -428,10 +583,10 @@
     "iuid": "a13b9b2a120741f2af40dbd525b2c748",
     "doi": "10.1016/j.isci.2025.114611",
     "pmid": "41630906",
-    "title": "Exploration of immune phenotypes in self-sampling citizens",
+    "title": "Exploration of immune phenotypes in self-sampling citizens.",
     "abstract": "Blood proteins have provided essential insights into how humans responded to the recent pandemic. To expand our understanding beyond patients seeking medical care, we conducted a citizen-centric survey with 2,000 random residents (age: 18-69 years) from Sweden's two largest cities in 2021. With self-sampled dried blood spots (DBS) and health information from 437 (22%) volunteers, we performed multi-analyte COVID-19 serology, measured autoantibodies (AAbs) against 22 interferons, and quantified 502 circulating low-abundant immune-related blood proteins. Antibody assays confirmed self-reported infections (26%) and vaccinations (40%), showed timing-dependent discrepancies in the immune response, and revealed anti-type I interferon AAbs co-occurring frequently alongside natural infections. Proteomics data added plausible mechanistic insights into cell-mediated processes: data-driven analyses revealed 24% of participants presented deviating immune phenotypes linked to infections, immunity, respiratory effects, and age. Multi-molecular DBS analysis of random layperson samples captured the broader spectrum of immune system states, adding relevant insights for clinical and public health investigations.",
-    "published": "2026-02-00",
-    "type": "journal-article",
+    "published": "2026-02-20",
+    "type": "journal article",
     "authors": [
       {
         "given": "Leo",
@@ -583,7 +738,11 @@
       "National Genomics Infrastructure": "Collaborative",
       "NGI Stockholm (Genomics Production)": "Service",
       "NGI Stockholm (Genomics Applications)": "Collaborative",
-      "NGI Short read": "Collaborative"
+      "NGI Short read": "Collaborative",
+      "Affinity Proteomics Stockholm": "Collaborative",
+      "NGI Proteomics": "Service",
+      "Affinity Proteomics Uppsala": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -605,136 +764,7 @@
     ],
     "notes": [],
     "created": "2026-02-26T13:37:49.302Z",
-    "modified": "2026-03-24T09:13:34.204Z",
-    "is_collab": true,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "20af1880766c43ec92b67618ebf96e75",
-    "doi": "10.1111/all.70209",
-    "pmid": "41498390",
-    "title": "Single-Cell Omics Analysis of Human Basophils Reveals Two Transcriptionally Distinct Populations.",
-    "abstract": "Basophils are implicated in various diseases including allergies, but a comprehensive single-cell characterization of human basophils has yet to be performed. Here, we aimed to generate a single-cell omics-based reference resource of circulating human basophils, integrating transcriptomic and large-scale immunoprofiling data. We also sought to investigate basophil heterogeneity at the molecular level.\n\nCirculating basophils were analyzed using cellular indexing of transcriptomes and epitopes by sequencing (CITE-seq). Both short- and long-read single-cell RNA-sequencing platforms were used to capture the transcriptomic data.\n\nCITE-seq enabled accurate identification and profiling of side scatterlow lineage- CCR3+ FcεRI+ basophils. Short-read single-cell RNA-sequencing data revealed two previously unresolved basophil populations, defined by 66 differentially expressed genes and reproducibly identified across donors. Despite the transcriptional differences, the populations displayed similar immunophenotypes based on more than 100 investigated cell surface markers. Long-read single-cell RNA-sequencing analysis confirmed the existence of the two populations and provided further insights into their gene expression profiles.\n\nWe present a multimodal single-cell resource that defines two novel transcriptionally distinct basophil populations. This resource, accessible through a user-friendly web interface, constitutes a cellular and molecular reference map for future studies of basophils in health and disease.",
-    "published": "2026-01-07",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Sofia",
-        "family": "Papavasileiou",
-        "initials": "S",
-        "orcid": "0000-0002-4066-5715",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/79bdcde693814787b551baca99852eb7.json"
-        }
-      },
-      {
-        "given": "Jiezhen",
-        "family": "Mo",
-        "initials": "J"
-      },
-      {
-        "given": "Daryl",
-        "family": "Boey",
-        "initials": "D"
-      },
-      {
-        "given": "Chenyan",
-        "family": "Wu",
-        "initials": "C"
-      },
-      {
-        "given": "Magnus",
-        "family": "Tronstad",
-        "initials": "M"
-      },
-      {
-        "given": "Lucille",
-        "family": "Margerie",
-        "initials": "L",
-        "orcid": "0000-0001-9537-1231",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/d5acd66266474d168d31cc60aa92294a.json"
-        }
-      },
-      {
-        "given": "Remi-André",
-        "family": "Olsen",
-        "initials": "RA"
-      },
-      {
-        "given": "Jörg A",
-        "family": "Bachmann",
-        "initials": "JA"
-      },
-      {
-        "given": "Jing Hui",
-        "family": "Low",
-        "initials": "JH"
-      },
-      {
-        "given": "Jocelyn",
-        "family": "Ong",
-        "initials": "J"
-      },
-      {
-        "given": "Lars Heede",
-        "family": "Blom",
-        "initials": "LH",
-        "orcid": "0000-0003-2027-727X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/1a5bcf890d60428b9e6569c0d435c08d.json"
-        }
-      },
-      {
-        "given": "Anand Kumar",
-        "family": "Andiappan",
-        "initials": "AK"
-      },
-      {
-        "given": "Gunnar",
-        "family": "Nilsson",
-        "initials": "G",
-        "orcid": "0000-0001-6795-5512",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/258ef97611dd4441a38e1baf2b517ecd.json"
-        }
-      },
-      {
-        "given": "Joakim S",
-        "family": "Dahlin",
-        "initials": "JS",
-        "orcid": "0000-0003-3007-9875",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/3d022071f86a451aba84b18fb0774461.json"
-        }
-      }
-    ],
-    "journal": {
-      "title": "Allergy",
-      "issn": "1398-9995",
-      "issn-l": "0105-4538"
-    },
-    "labels": {
-      "National Genomics Infrastructure": "Service",
-      "NGI Stockholm (Genomics Production)": "Service",
-      "NGI Stockholm (Genomics Applications)": "Collaborative",
-      "NGI Single cell": "Collaborative",
-      "NGI Short read": "Service",
-      "NGI Long read": "Collaborative"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/20af1880766c43ec92b67618ebf96e75.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/20af1880766c43ec92b67618ebf96e75"
-      }
-    },
-    "xrefs": [],
-    "notes": [],
-    "created": "2026-01-08T07:58:10.538Z",
-    "modified": "2026-01-08T07:58:10.841Z",
+    "modified": "2026-11-30T10:30:19.799Z",
     "is_collab": true,
     "is_tech_dev": false
   },
@@ -1713,7 +1743,7 @@
     "pmid": "42860441",
     "title": "Expression patterns of CD24 and CD27 resolve the origins and gradual differentiation of CD11c+ atypical memory B-cells after malaria infection.",
     "abstract": "Atypical B-cells (ABCs) are observed across infections, yet their ontogeny and differentiation remain unclear. Using high-dimensional flow cytometry, single-cell transcriptomics, V(D)J sequencing, and functional assays in samples from individuals with malaria and healthy donors, we identify markers of cellular origin while tracking ABC differentiation. Early ABCs express CD11c and arise predominantly from memory B-cells. Two intermediate states originate from germinal center-derived and marginal zone-like B-cells. Pseudotime and lineage analyses reveal trajectories marked by progressive loss of CD24 and CD27, which is recapitulated in vitro, defining bona fide differentiation programs. Differentiation culminates in late ABCs lacking CD24, CD27, and CD21, while expressing CD11c, T-bet, and NKG7 at high levels, exhibiting partial overlap with double-negative-2 B-cells. Early and intermediate stages show greater plasma-cell differentiation potential and cytokine production capacity, whereas later stages acquire transcriptomic signatures of antigen presentation and association with microbial particles, defining stage-dependent functions that reconcile conflicting ABC roles. Comparable ABC populations occur in healthy blood and tonsils, with tissue-associated class switching and CD86 expression consistent with recent T-cell interaction. This framework consolidates ABC definitions along a single differentiation axis and clarifies their cellular origins.",
-    "published": "2026-10-11",
+    "published": "2026-11-00",
     "type": "journal article",
     "authors": [
       {
@@ -1800,14 +1830,18 @@
     ],
     "journal": {
       "title": "EMBO J.",
+      "volume": "45",
+      "issue": "21",
       "issn": "1460-2075",
-      "issn-l": "0261-4189"
+      "issn-l": "0261-4189",
+      "pages": "7468-7488"
     },
     "labels": {
       "NGI Stockholm (Genomics Production)": "Service",
       "National Genomics Infrastructure": "Service",
       "NGI Single cell": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service"
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -1819,13 +1853,114 @@
     },
     "xrefs": [
       {
+        "db": "pmc",
+        "key": "PMC13728153"
+      },
+      {
         "db": "pii",
         "key": "10.1038/s44318-026-00941-7"
       }
     ],
     "notes": [],
     "created": "2026-10-13T09:03:17.111Z",
-    "modified": "2026-10-13T09:03:17.684Z",
+    "modified": "2026-11-30T10:21:27.996Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "c7ecb533dec64fa98f27357ccfb28149",
+    "doi": "10.1172/jci.insight.199206",
+    "pmid": "42709494",
+    "title": "Previous malaria exposure attenuates monocyte-driven inflammation and correlates with modulation of the B cell response.",
+    "abstract": "Clinical immunity to malaria develops after repeated malaria episodes. In this process, the inflammatory response is modulated to respond less vigorously upon reinfection. Monocytes are a major source of proinflammatory mediators during blood-stage infection and are known to adapt to repeated pathogen exposure. Here, we investigated the effect of previous malaria exposure on monocytes during blood-stage malaria by comparing the response in previously exposed and primary infected individuals. We observed reduced levels of several proinflammatory chemokines in previously exposed individuals, linked to changes in monocytes. Similarly, BAFF levels were lower in these individuals and associated with modulation of monocyte and dendritic cells. This affected the BAFF/BAFF-R axis, crucial for B cell responses, correlating with increasing parasite-specific antibody levels. Collectively, we present insights into how previous malaria exposure shapes monocyte responses during acute malaria and how these, in turn, correlate with modulation of the B cell compartment and humoral immune response.",
+    "published": "2026-10-22",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Maximilian Julius",
+        "family": "Lautenbach",
+        "initials": "MJ"
+      },
+      {
+        "given": "Pengjun",
+        "family": "Xi",
+        "initials": "P"
+      },
+      {
+        "given": "Linn",
+        "family": "Kleberg",
+        "initials": "L"
+      },
+      {
+        "given": "Alan-Dine",
+        "family": "Courey-Ghaouzi",
+        "initials": "A"
+      },
+      {
+        "given": "Maia Serene",
+        "family": "Gower",
+        "initials": "MS"
+      },
+      {
+        "given": "Carolina",
+        "family": "Sousa Silva",
+        "initials": "C"
+      },
+      {
+        "given": "Felicia",
+        "family": "Chammas",
+        "initials": "F"
+      },
+      {
+        "given": "Anna",
+        "family": "Färnert",
+        "initials": "A"
+      },
+      {
+        "given": "Christopher",
+        "family": "Sundling",
+        "initials": "C"
+      }
+    ],
+    "journal": {
+      "title": "JCI Insight",
+      "volume": "11",
+      "issue": "20",
+      "issn": "2379-3708",
+      "issn-l": "2379-3708",
+      "pages": null
+    },
+    "labels": {
+      "NGI Stockholm (Genomics Production)": "Service",
+      "National Genomics Infrastructure": "Service",
+      "NGI Single cell": "Service",
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Affinity Proteomics Uppsala": "Service",
+      "NGI Proteomics": "Service",
+      "NGI Uppsala (SNP&SEQ Technology Platform)": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13726556"
+      },
+      {
+        "db": "pii",
+        "key": "199206"
+      }
+    ],
+    "notes": [],
+    "created": "2026-10-13T09:05:24.801Z",
+    "modified": "2026-11-29T15:04:09.524Z",
     "is_collab": false,
     "is_tech_dev": false
   },
@@ -2216,93 +2351,6 @@
   },
   {
     "entity": "publication",
-    "iuid": "c7ecb533dec64fa98f27357ccfb28149",
-    "doi": "10.1172/jci.insight.199206",
-    "pmid": "42709494",
-    "title": "Previous malaria exposure attenuates monocyte-driven inflammation and correlates with modulation of the B cell response.",
-    "abstract": "Clinical immunity to malaria develops after repeated malaria episodes. In this process, the inflammatory response is modulated to respond less vigorously upon reinfection. Monocytes are a major source of pro-inflammatory mediators during blood-stage infection and are known to adapt to repeated pathogen exposure. Here, we investigated the impact of previous malaria exposure on monocytes during blood-stage malaria by comparing the response in previously exposed and primary infected individuals. We observed reduced levels of several proinflammatory chemokines in previously exposed individuals, linked to changes in monocytes. Similarly, BAFF levels were lower in these individuals and associated with modulation of monocyte and dendritic cells. This affected the BAFF-BAFF-R axis, crucial for B cell responses, correlating with increasing parasite-specific antibody levels. Collectively, we present insights into how previous malaria exposure shapes monocyte responses during acute malaria and how these in turn correlate with modulation of the B cell compartment and humoral immune response. .",
-    "published": "2026-09-08",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Maximilian Julius",
-        "family": "Lautenbach",
-        "initials": "MJ"
-      },
-      {
-        "given": "Pengjun",
-        "family": "Xi",
-        "initials": "P"
-      },
-      {
-        "given": "Linn",
-        "family": "Kleberg",
-        "initials": "L"
-      },
-      {
-        "given": "Alan-Dine",
-        "family": "Courey-Ghaouzi",
-        "initials": "AD"
-      },
-      {
-        "given": "Maia Serene",
-        "family": "Gower",
-        "initials": "MS"
-      },
-      {
-        "given": "Carolina",
-        "family": "Sousa Silva",
-        "initials": "C"
-      },
-      {
-        "given": "Felicia",
-        "family": "Chammas",
-        "initials": "F"
-      },
-      {
-        "given": "Anna",
-        "family": "Färnert",
-        "initials": "A"
-      },
-      {
-        "given": "Christopher",
-        "family": "Sundling",
-        "initials": "C"
-      }
-    ],
-    "journal": {
-      "title": "JCI Insight",
-      "issn": "2379-3708",
-      "issn-l": "2379-3708"
-    },
-    "labels": {
-      "NGI Stockholm (Genomics Production)": "Service",
-      "National Genomics Infrastructure": "Service",
-      "NGI Single cell": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pii",
-        "key": "199206"
-      }
-    ],
-    "notes": [],
-    "created": "2026-10-13T09:05:24.801Z",
-    "modified": "2026-10-13T09:05:24.807Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
     "iuid": "9ea1e59aa4c74cb18edde8f7e6504850",
     "doi": "10.1158/2326-6066.CIR-25-1309",
     "pmid": "42330494",
@@ -2379,7 +2427,8 @@
       "NGI Stockholm (Genomics Production)": "Service",
       "National Genomics Infrastructure": "Service",
       "NGI Single cell": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service"
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -2401,7 +2450,244 @@
     ],
     "notes": [],
     "created": "2026-09-08T15:02:26.109Z",
-    "modified": "2026-10-13T06:33:10.928Z",
+    "modified": "2026-11-30T10:22:48.125Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "7ec2c93e115a425fa0192f5861a2ccbc",
+    "doi": "10.1111/ene.70741",
+    "pmid": "42698373",
+    "title": "Protein Biomarkers in Risk and Prognosis of Amyotrophic Lateral Sclerosis.",
+    "abstract": "Plasma and cerebrospinal fluid (CSF) protein biomarkers in amyotrophic lateral sclerosis (ALS) may provide insight into disease mechanisms and yield clinically useful biomarkers.\n\nOverall, 363 proteins in plasma and CSF from 198 patients with ALS and 125 matched controls were profiled using Olink assays. Associations with disease status, survival, and functional decline, as well as longitudinal biomarker stability across the disease course were assessed, together with network and enrichment analyses. ALS risk-associated biomarkers were externally validated in the UK Biobank (UKB).\n\nOverall, 125 proteins were significantly associated with at least one outcome (i.e., case status, risk, survival, or functional decline), and 21 were associated with three or more outcomes. NEFL was the most robust biomarker in plasma and CSF, alongside TNFRSF12A in plasma and CSF, EDA2R in plasma, and FABP4 in plasma and CSF. Most biomarkers remained stable longitudinally across the disease course. ALS risk-associated biomarkers were replicated in UKB, in which > 3000 plasma proteins were measured in 52,990 participants, including 298 with ALS. Network and enrichment analyses highlighted their roles in immune response and extracellular-matrix remodeling, and their enrichments in the brain and T-cell subsets. Construction of an ALS risk-prediction model achieved an ROC-AUC of 0.72 in the UKB validation cohort.\n\nThese findings suggest candidate protein biomarkers for ALS risk stratification, early detection, and clinical therapeutic monitoring.",
+    "published": "2026-09-00",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Lu",
+        "family": "Pan",
+        "initials": "L",
+        "orcid": "0000-0001-7467-6992",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/4e446ee543a94babbe11f379bde2885c.json"
+        }
+      },
+      {
+        "given": "Can",
+        "family": "Hou",
+        "initials": "C",
+        "orcid": "0000-0002-6903-6007",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/340f007b66a84d33bf002ac4b72347d0.json"
+        }
+      },
+      {
+        "given": "Christina",
+        "family": "Seitz",
+        "initials": "C"
+      },
+      {
+        "given": "Caroline",
+        "family": "Ingre",
+        "initials": "C",
+        "orcid": "0000-0001-5327-7204",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/e96ed16f5d2648b5a3f039b74fb284c0.json"
+        }
+      },
+      {
+        "given": "Åsa K",
+        "family": "Hedman",
+        "initials": "ÅK"
+      },
+      {
+        "given": "Jose",
+        "family": "Laffita",
+        "initials": "J",
+        "orcid": "0009-0000-6516-0185",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/7897ab99b18b482cb66df97d2b85fb20.json"
+        }
+      },
+      {
+        "given": "Trung Nghia",
+        "family": "Vu",
+        "initials": "TN",
+        "orcid": "0000-0001-7945-5750",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/d90993bc42694d969a24a50f21393b76.json"
+        }
+      },
+      {
+        "given": "Yudi",
+        "family": "Pawitan",
+        "initials": "Y",
+        "orcid": "0000-0003-0324-7052",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/095052d8ea7c480b9c32b373795465b4.json"
+        }
+      },
+      {
+        "given": "Abbe",
+        "family": "Ullgren",
+        "initials": "A"
+      },
+      {
+        "given": "Solmaz",
+        "family": "Yazdani",
+        "initials": "S"
+      },
+      {
+        "given": "John",
+        "family": "Andersson",
+        "initials": "J",
+        "orcid": "0000-0003-2799-6349",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/4d8699a1bba24f13ac2cbd04cac098b6.json"
+        }
+      },
+      {
+        "given": "Emily E",
+        "family": "Joyce",
+        "initials": "EE",
+        "orcid": "0000-0001-9722-5596",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/117a45d0592a4959a3bef61692001c27.json"
+        }
+      },
+      {
+        "given": "Charilaos",
+        "family": "Chourpiliadis",
+        "initials": "C",
+        "orcid": "0000-0002-4733-5698",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/8aee60a6e07049e1a45172257d96f8e2.json"
+        }
+      },
+      {
+        "given": "Anikó",
+        "family": "Lovik",
+        "initials": "A",
+        "orcid": "0000-0002-6397-5011",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/1a240a84a23645bf9de27ce2ac305aa7.json"
+        }
+      },
+      {
+        "given": "Yan",
+        "family": "Chen",
+        "initials": "Y"
+      },
+      {
+        "given": "Sebastian A",
+        "family": "Lewandowski",
+        "initials": "SA",
+        "orcid": "0000-0002-5935-0211",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/02d620b1beb54677a7ce7a9285b88227.json"
+        }
+      },
+      {
+        "given": "Oscar",
+        "family": "Fernandez-Capetillo",
+        "initials": "O"
+      },
+      {
+        "given": "Myriam",
+        "family": "Barz",
+        "initials": "M",
+        "orcid": "0000-0002-5012-4779",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/3a966701e9514cbc99e736070c9bbf3a.json"
+        }
+      },
+      {
+        "given": "Kristin",
+        "family": "Samuelsson",
+        "initials": "K",
+        "orcid": "0000-0003-3116-7578",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/ef848c501b8544619f36394f271409b2.json"
+        }
+      },
+      {
+        "given": "Rayomand",
+        "family": "Press",
+        "initials": "R",
+        "orcid": "0000-0001-7077-2530",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/1c487081cb3a4a19a543a5d55b664803.json"
+        }
+      },
+      {
+        "given": "Fredrik",
+        "family": "Piehl",
+        "initials": "F",
+        "orcid": "0000-0001-8329-5219",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/ee04062fbee34836a4fa3f4d2e8076cd.json"
+        }
+      },
+      {
+        "given": "Caroline",
+        "family": "Graff",
+        "initials": "C",
+        "orcid": "0000-0002-9949-2951",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/3faadb7b187046b090d947f85d8c4dd1.json"
+        }
+      },
+      {
+        "given": "Anders",
+        "family": "Mälarstig",
+        "initials": "A",
+        "orcid": "0000-0003-2608-1358",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/e70c845d32264b448e0b4631b826be6d.json"
+        }
+      },
+      {
+        "given": "Fang",
+        "family": "Fang",
+        "initials": "F",
+        "orcid": "0000-0002-3310-6456",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/5ab8a681a053477b81f093cbd6232947.json"
+        }
+      }
+    ],
+    "journal": {
+      "title": "Eur. J. Neurol.",
+      "volume": "33",
+      "issue": "9",
+      "issn": "1468-1331",
+      "issn-l": "1351-5101",
+      "pages": "e70741"
+    },
+    "labels": {
+      "NGI Single cell": "Service",
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Eukaryotic Single Cell Genomics (ESCG)": "Service",
+      "National Genomics Infrastructure": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/7ec2c93e115a425fa0192f5861a2ccbc.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/7ec2c93e115a425fa0192f5861a2ccbc"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13545642"
+      }
+    ],
+    "notes": [],
+    "created": "2026-11-11T12:08:10.192Z",
+    "modified": "2026-11-11T12:08:10.684Z",
     "is_collab": false,
     "is_tech_dev": false
   },
@@ -2412,7 +2698,7 @@
     "pmid": "42601506",
     "title": "3D chromatin organisation contributes to the regulatory logic in differentiating lymphatic endothelium.",
     "abstract": "Gene activation and repression is an integral part of embryonic development and tissue formation. Changes in chromatin organisation dictate accessibility to gene regulatory elements, controlling gene expression. Although several molecular regulators of lymphatic endothelial cell (LEC) development have been identified, the role of chromatin organisation in the acquisition of LEC identity remains unclear. In this study, we combine HiC and ATAC-sequencing to map 3D chromatin architecture and accessibility in LECs and blood endothelial cells (BECs). We identify cell type-specific topologically associating domains (TADs), and discovered TAD boundaries changes and differentially segregating enhancers in lymphatic-associated loci, such as prox1a and tbx1. Our multi-omic approach also defines the regulatory logic of nine LEC-enriched genes. In vivo validation of ATAC- and HiC-based enhancers confirms their activity in LECs. Leveraging these datasets, we reconstructed mafba tissue-specific regulatory networks identifying a genetic interaction with tfe3a in vivo limiting ectopic vessel formation. Overall, our work provides a powerful resource of multi-omic datasets that can be used to systematically determine the regulatory networks governing LEC identity and genes linked to lymphatic disease.",
-    "published": "2026-08-14",
+    "published": "2026-09-00",
     "type": "journal article",
     "authors": [
       {
@@ -2478,15 +2764,22 @@
     ],
     "journal": {
       "title": "EMBO Rep.",
+      "volume": "27",
+      "issue": "18",
       "issn": "1469-3178",
-      "issn-l": "1469-221X"
+      "issn-l": "1469-221X",
+      "pages": "5262-5291"
     },
     "labels": {
       "NGI Stockholm (Genomics Production)": "Service",
       "NGI Short read": "Service",
       "NGI Stockholm (Genomics Applications)": "Service",
       "NGI Other": "Service",
-      "National Genomics Infrastructure": "Service"
+      "National Genomics Infrastructure": "Service",
+      "Bioinformatics Support, Infrastructure and Training": "Service",
+      "Bioinformatics (NBIS)": "Service",
+      "Bioinformatics Support and Infrastructure": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -2498,13 +2791,17 @@
     },
     "xrefs": [
       {
+        "db": "pmc",
+        "key": "PMC13601605"
+      },
+      {
         "db": "pii",
         "key": "10.1038/s44319-026-00895-1"
       }
     ],
     "notes": [],
     "created": "2026-08-26T11:17:22.932Z",
-    "modified": "2026-08-26T11:17:23.345Z",
+    "modified": "2026-11-30T10:23:22.808Z",
     "is_collab": false,
     "is_tech_dev": false
   },
@@ -2774,7 +3071,8 @@
       "NGI Stockholm (Genomics Production)": "Service",
       "NGI Short read": "Service",
       "National Genomics Infrastructure": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service"
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
     },
     "links": {
       "self": {
@@ -2792,138 +3090,7 @@
     ],
     "notes": [],
     "created": "2026-07-14T17:40:48.791Z",
-    "modified": "2026-10-12T13:21:24.504Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "f3a80f800f3f4f8191d234dff89c3a03",
-    "doi": "10.70962/jhi.20260011",
-    "pmid": "42169676",
-    "title": "Fibroblast-driven collagen expansion and altered thymic medullary niches in 22q11.2 deletion syndrome.",
-    "abstract": "22q11.2 deletion syndrome (22q11DS) is associated with congenital anomalies and variable thymic hypoplasia with T cell lymphopenia and immune dysregulation. However, the spatial organization of human thymic lymphopoiesis and stromal mechanisms contributing to thymic dysfunction in 22q11DS remain incompletely defined. We applied spatial transcriptomic and spatial proteomic analyses on thymic samples from two 22q11DS patients and compared them with healthy controls. Across 22q11DS samples, we observed alterations in the corticomedullary organization and in the frequencies of fibroblasts, B cells, regulatory T cells, and mTEC subsets. These features coincided with a prominent remodeling of the mesenchymal compartment, including increased expression of extracellular matrix programs and collagens, and predicted disruption in mesenchymal-epithelial cell crosstalk. In the medulla, we observed alterations in interferon-associated gene programs within a colocalized niche comprising B cells, antigen-presenting cells, and mTEC subsets. Together, this provides an integrated spatial map of the 22q11DS thymus and nominates stromal remodeling as a candidate driver of impaired central tolerance induction in 22q11DS.",
-    "published": "2026-07-06",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Viktoria",
-        "family": "Hennings",
-        "initials": "V",
-        "orcid": "0000-0002-7789-8299",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/c52800e09fce43178a7b42966f17c67c.json"
-        }
-      },
-      {
-        "given": "Jenny",
-        "family": "Lingman Framme",
-        "initials": "J",
-        "orcid": "0000-0001-5665-1927",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/adf94743f00c47fa98def118f68b791a.json"
-        }
-      },
-      {
-        "given": "Karolina",
-        "family": "Thörn",
-        "initials": "K",
-        "orcid": "0009-0000-1185-283X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/3aa1200b5ade4d25bfb04fd25260384b.json"
-        }
-      },
-      {
-        "given": "Christina",
-        "family": "Lundqvist",
-        "initials": "C",
-        "orcid": "0000-0002-2256-4072",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/10b339e6cc1f48f3a5f736201038ee59.json"
-        }
-      },
-      {
-        "given": "Andri",
-        "family": "Lemarquis",
-        "initials": "A",
-        "orcid": "0000-0001-5165-0247",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/776e9a2ecebf446ba4d0e3d20c8d793c.json"
-        }
-      },
-      {
-        "given": "Solveig",
-        "family": "Oskarsdottir",
-        "initials": "S",
-        "orcid": "0000-0002-6029-8844",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/45f3baa525f84d4fa940bb65a8ea2358.json"
-        }
-      },
-      {
-        "given": "Esbjörn",
-        "family": "Telemo",
-        "initials": "E",
-        "orcid": "0000-0001-8334-9096",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/47025b93964e47a7ac75c5c483881048.json"
-        }
-      },
-      {
-        "given": "Åsa",
-        "family": "Björklund",
-        "initials": "Å",
-        "orcid": "0000-0003-2224-7090",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/8eb8c1fc5f704cbfb87471226485ae1f.json"
-        }
-      },
-      {
-        "given": "Olov",
-        "family": "Ekwall",
-        "initials": "O",
-        "orcid": "0000-0002-4506-9955",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/2d7af11d7d30410d8fe5f3b5fbd0ba1d.json"
-        }
-      }
-    ],
-    "journal": {
-      "title": "J Hum Immun",
-      "volume": "2",
-      "issue": "4",
-      "issn": "3065-8993",
-      "issn-l": null,
-      "pages": "e20260011"
-    },
-    "labels": {
-      "Spatial Proteomics": "Service",
-      "NGI Stockholm (Genomics Production)": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service",
-      "National Genomics Infrastructure": "Service",
-      "NGI Spatial omics": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/f3a80f800f3f4f8191d234dff89c3a03.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/f3a80f800f3f4f8191d234dff89c3a03"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pmc",
-        "key": "PMC13177773"
-      },
-      {
-        "db": "pii",
-        "key": "jhi.20260011"
-      }
-    ],
-    "notes": [],
-    "created": "2026-08-13T08:40:13.364Z",
-    "modified": "2026-08-26T13:36:31.255Z",
+    "modified": "2026-11-30T10:24:50.695Z",
     "is_collab": false,
     "is_tech_dev": false
   }
