@@ -470,6 +470,811 @@
   },
   {
     "entity": "publication",
+    "iuid": "3fe6d7902e904dc08665f163885c9ac2",
+    "doi": "10.1038/s41467-026-79380-1",
+    "pmid": "43073272",
+    "title": "ALKR1275Q expands Schwann cell precursor-like cells during sympathoadrenal commitment, creating a permissive state for neuroblastoma initiation.",
+    "abstract": "Neuroblastoma (NB) arises from neural crest-derived cells of the sympathoadrenal lineage, yet how predisposing genetic lesions influence early human development remains poorly understood. Here, we use patient-derived induced pluripotent stem cell (iPSC) models carrying the familial ALK R1275Q mutation to investigate its role during sympathoadrenal differentiation. We show that ALK R1275Q delays lineage maturation and sustains a proliferative progenitor state characterized by elevated ALK signaling and expansion of a Schwann cell precursor (SCP)-like population. This SCP-like state persists during differentiation and is reduced by ALK inhibition or CRISPR-based mutation correction. Although ALK R1275Q alone is insufficient to drive tumor formation in vivo, it enhances susceptibility to oncogenic transformation in cooperation with MYCN. Together, these findings support a model in which ALK R1275Q reshapes developmental trajectories by maintaining a proliferative SCP-like progenitor state, thereby creating a permissive cellular context for NB initiation.",
+    "published": "2026-11-23",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Mingzhi",
+        "family": "Liu",
+        "initials": "M",
+        "orcid": "0000-0001-5842-8307",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/6dc5d2bd77664158976f148e4088ae5c.json"
+        }
+      },
+      {
+        "given": "Panagiotis Alkinoos",
+        "family": "Polychronopoulos",
+        "initials": "PA"
+      },
+      {
+        "given": "Yiming",
+        "family": "Xia",
+        "initials": "Y"
+      },
+      {
+        "given": "Ann-Sophie",
+        "family": "Oppelt",
+        "initials": "AS",
+        "orcid": "0009-0002-5051-2509",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/900fdb2bf9df413ab587a9aa73ed4192.json"
+        }
+      },
+      {
+        "given": "Ana Marin",
+        "family": "Navarro",
+        "initials": "AM"
+      },
+      {
+        "given": "Tzu-Po",
+        "family": "Chuang",
+        "initials": "TP"
+      },
+      {
+        "given": "Veronica",
+        "family": "Zubillaga",
+        "initials": "V"
+      },
+      {
+        "given": "Huaitao",
+        "family": "Cheng",
+        "initials": "H",
+        "orcid": "0000-0001-7948-2417",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/9a88b7a31d1b4f1d8596d22ee0cd03de.json"
+        }
+      },
+      {
+        "given": "Qirong",
+        "family": "Lin",
+        "initials": "Q"
+      },
+      {
+        "given": "Lola",
+        "family": "Boutin",
+        "initials": "L",
+        "orcid": "0000-0001-7928-6731",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/371c988cc4be47cf86c2c777922e3557.json"
+        }
+      },
+      {
+        "given": "Mercè",
+        "family": "Baulenas-Farrés",
+        "initials": "M",
+        "orcid": "0000-0002-3851-4723",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/54c1893220a349fbaa3c4cde675bdca4.json"
+        }
+      },
+      {
+        "given": "Jinhye",
+        "family": "Ryu",
+        "initials": "J"
+      },
+      {
+        "given": "Leilei",
+        "family": "Zhou",
+        "initials": "L"
+      },
+      {
+        "given": "Hugo",
+        "family": "Metzger",
+        "initials": "H",
+        "orcid": "0009-0000-1837-0753",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/6ef4f538f2854ae1a0564ff715e7c062.json"
+        }
+      },
+      {
+        "given": "Martin",
+        "family": "Enge",
+        "initials": "M",
+        "orcid": "0000-0001-8748-8931",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/5f0603526469424dbc6008597dafeb59.json"
+        }
+      },
+      {
+        "given": "Daniel",
+        "family": "Bexell",
+        "initials": "D",
+        "orcid": "0000-0001-9426-9550",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/dda650768a264d93a80f40da6cb8d7e1.json"
+        }
+      },
+      {
+        "given": "John Inge",
+        "family": "Johnsen",
+        "initials": "JI",
+        "orcid": "0000-0003-1277-812X",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/4c5b7b4c780349afacf3063e311c334e.json"
+        }
+      },
+      {
+        "given": "Oscar C",
+        "family": "Bedoya-Reina",
+        "initials": "OC"
+      },
+      {
+        "given": "Ruth",
+        "family": "Palmer",
+        "initials": "R",
+        "orcid": "0000-0002-2735-8470",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/808281ecc2634b66a274895e58a122bd.json"
+        }
+      },
+      {
+        "given": "Per",
+        "family": "Kogner",
+        "initials": "P",
+        "orcid": "0000-0002-2202-9694",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/e963274b921a4a2c8263f509334d4e22.json"
+        }
+      },
+      {
+        "given": "Anna",
+        "family": "Falk",
+        "initials": "A",
+        "orcid": "0000-0003-1634-8610",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/8b708dfb7f0548589bdee53d6e6b536e.json"
+        }
+      },
+      {
+        "given": "Margareta",
+        "family": "Wilhelm",
+        "initials": "M",
+        "orcid": "0000-0002-0516-9724",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/fa0ccfc8178142e4954e05e25613d751.json"
+        }
+      }
+    ],
+    "journal": {
+      "title": "Nat Commun",
+      "volume": "17",
+      "issue": "1",
+      "issn": "2041-1723",
+      "issn-l": "2041-1723"
+    },
+    "labels": {
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "National Genomics Infrastructure": "Service",
+      "NGI Short read": "Service",
+      "NGI Single cell": "Service",
+      "NGI Stockholm (Genomics Production)": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/3fe6d7902e904dc08665f163885c9ac2.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/3fe6d7902e904dc08665f163885c9ac2"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13793629"
+      },
+      {
+        "db": "pii",
+        "key": "10.1038/s41467-026-79380-1"
+      }
+    ],
+    "notes": [],
+    "created": "2026-12-14T11:04:35.303Z",
+    "modified": "2026-12-14T11:04:35.632Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "c7ecb533dec64fa98f27357ccfb28149",
+    "doi": "10.1172/jci.insight.199206",
+    "pmid": "42709494",
+    "title": "Previous malaria exposure attenuates monocyte-driven inflammation and correlates with modulation of the B cell response.",
+    "abstract": "Clinical immunity to malaria develops after repeated malaria episodes. In this process, the inflammatory response is modulated to respond less vigorously upon reinfection. Monocytes are a major source of proinflammatory mediators during blood-stage infection and are known to adapt to repeated pathogen exposure. Here, we investigated the effect of previous malaria exposure on monocytes during blood-stage malaria by comparing the response in previously exposed and primary infected individuals. We observed reduced levels of several proinflammatory chemokines in previously exposed individuals, linked to changes in monocytes. Similarly, BAFF levels were lower in these individuals and associated with modulation of monocyte and dendritic cells. This affected the BAFF/BAFF-R axis, crucial for B cell responses, correlating with increasing parasite-specific antibody levels. Collectively, we present insights into how previous malaria exposure shapes monocyte responses during acute malaria and how these, in turn, correlate with modulation of the B cell compartment and humoral immune response.",
+    "published": "2026-10-22",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Maximilian Julius",
+        "family": "Lautenbach",
+        "initials": "MJ"
+      },
+      {
+        "given": "Pengjun",
+        "family": "Xi",
+        "initials": "P"
+      },
+      {
+        "given": "Linn",
+        "family": "Kleberg",
+        "initials": "L"
+      },
+      {
+        "given": "Alan-Dine",
+        "family": "Courey-Ghaouzi",
+        "initials": "A"
+      },
+      {
+        "given": "Maia Serene",
+        "family": "Gower",
+        "initials": "MS"
+      },
+      {
+        "given": "Carolina",
+        "family": "Sousa Silva",
+        "initials": "C"
+      },
+      {
+        "given": "Felicia",
+        "family": "Chammas",
+        "initials": "F"
+      },
+      {
+        "given": "Anna",
+        "family": "Färnert",
+        "initials": "A"
+      },
+      {
+        "given": "Christopher",
+        "family": "Sundling",
+        "initials": "C"
+      }
+    ],
+    "journal": {
+      "title": "JCI Insight",
+      "volume": "11",
+      "issue": "20",
+      "issn": "2379-3708",
+      "issn-l": "2379-3708",
+      "pages": null
+    },
+    "labels": {
+      "NGI Stockholm (Genomics Production)": "Service",
+      "National Genomics Infrastructure": "Service",
+      "NGI Single cell": "Service",
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Affinity Proteomics Uppsala": "Service",
+      "NGI Proteomics": "Service",
+      "NGI Uppsala (SNP&SEQ Technology Platform)": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13726556"
+      },
+      {
+        "db": "pii",
+        "key": "199206"
+      }
+    ],
+    "notes": [],
+    "created": "2026-10-13T09:05:24.801Z",
+    "modified": "2026-11-29T15:04:09.524Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "2dc5d9cb04764976a695f1713c6ad85f",
+    "doi": "10.1038/s41588-026-02748-y",
+    "pmid": "42786296",
+    "title": "Atlas of cell types and regulatory elements underlying human facial diversity.",
+    "abstract": "Human genetic diversity generates an astonishing variety of facial shapes, and craniofacial anomalies rank among the most common birth defects. Identifying the cellular mechanisms that mediate the genome's influence on facial variation remains a challenge. Here we created a multimodal facial atlas across embryonic weeks 6-11, providing single-cell transcriptomics, chromatin accessibility and spatial transcriptomics, all at single-cell resolution. We characterized 56 cell states, mapping mesenchymal subtypes and their gene-enhancer cis-regulatory landscapes in space and time. Gene expression associations with facial traits were strongest in early mesenchymal progenitor cells, gradually becoming more region restricted. Autocorrelation analysis revealed patterning genes that define spatial neighborhoods of mesenchyme, potentially explaining trait specificity of their nearby variants. Enhancers of key pathology-related genes were found to be likely vehicles for generating facial variation in modern human populations. One such enhancer, linked to PAX1 expression, appears to be important for normal skeletal development in mice. Finally, facial effects inferred from the genome-wide association study, cell signaling interaction analysis and validation in mice revealed that peripheral nerves fine-tune maxilla shape during embryonic development. Together, these data offer new insights into the mechanisms underlying human phenotypic individuality and yield a multimodal atlas useful for studying craniofacial development and abnormalities.",
+    "published": "2026-09-24",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Alek G",
+        "family": "Erickson",
+        "initials": "AG",
+        "orcid": "0000-0001-7110-9386",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/0fcd4f91a2fa4847a1d81bb5be2b1da9.json"
+        }
+      },
+      {
+        "given": "Yaakov",
+        "family": "Gershtein",
+        "initials": "Y"
+      },
+      {
+        "given": "Rozalina",
+        "family": "Galimullina",
+        "initials": "R",
+        "orcid": "0009-0007-9937-3622",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/edd81c9e93f4420d99bdba96db9a1986.json"
+        }
+      },
+      {
+        "given": "Felix",
+        "family": "Waern",
+        "initials": "F",
+        "orcid": "0009-0004-9628-4868",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/0daa735c8784430dada8b3401aee3377.json"
+        }
+      },
+      {
+        "given": "Tonyak",
+        "family": "Riba",
+        "initials": "T"
+      },
+      {
+        "given": "Markéta",
+        "family": "Kaiser",
+        "initials": "M",
+        "orcid": "0000-0002-5200-7365",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/ad2bf55bfa2240458ad9a4d73fe9baff.json"
+        }
+      },
+      {
+        "given": "Daniela",
+        "family": "Schnyder",
+        "initials": "D",
+        "orcid": "0000-0002-9594-3823",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/d0c9aa863b224ffda812d2d050830f35.json"
+        }
+      },
+      {
+        "given": "Lei",
+        "family": "Li",
+        "initials": "L"
+      },
+      {
+        "given": "Nikita",
+        "family": "Vaulin",
+        "initials": "N",
+        "orcid": "0009-0002-3570-4385",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/2a6d2ea5ceed4d69804682a04ac2baad.json"
+        }
+      },
+      {
+        "given": "Saga",
+        "family": "Samuelsson",
+        "initials": "S"
+      },
+      {
+        "given": "Aliia",
+        "family": "Murtazina",
+        "initials": "A"
+      },
+      {
+        "given": "Sergey",
+        "family": "Isaev",
+        "initials": "S",
+        "orcid": "0000-0002-0404-9261",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/38edf29746f8482d96f99cecb248dea4.json"
+        }
+      },
+      {
+        "given": "Thibault",
+        "family": "Bouderlique",
+        "initials": "T",
+        "orcid": "0000-0002-3926-990X",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/95261ae9454044129590906f1f686bc0.json"
+        }
+      },
+      {
+        "given": "Viktoria",
+        "family": "Parobkova",
+        "initials": "V",
+        "orcid": "0009-0004-7996-8328",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/de946ea6668f4a12bc3c363c8b5204c1.json"
+        }
+      },
+      {
+        "given": "Hugo",
+        "family": "Zeberg",
+        "initials": "H",
+        "orcid": "0000-0001-7118-1249",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/090e842ed8ff4cf2a3fe5f8e58118e58.json"
+        }
+      },
+      {
+        "given": "Tomáš",
+        "family": "Zikmund",
+        "initials": "T",
+        "orcid": "0000-0003-2948-5198",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/7648df9d2584437d8388fab4a130d4eb.json"
+        }
+      },
+      {
+        "given": "Jozef",
+        "family": "Kaiser",
+        "initials": "J",
+        "orcid": "0000-0002-7397-125X",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/98b611052bed483eb58f6ac51b35e003.json"
+        }
+      },
+      {
+        "given": "Kaj",
+        "family": "Fried",
+        "initials": "K",
+        "orcid": "0000-0002-9997-7078",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/b46eaae026524ee6b9b589f12846b458.json"
+        }
+      },
+      {
+        "given": "Elena I",
+        "family": "Shagimardanova",
+        "initials": "EI"
+      },
+      {
+        "given": "Leyla",
+        "family": "Shigapova",
+        "initials": "L",
+        "orcid": "0000-0001-6292-6560",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/ddc528358eab42f8bdf32143401bde8f.json"
+        }
+      },
+      {
+        "given": "Guzel R",
+        "family": "Gazizova",
+        "initials": "GR"
+      },
+      {
+        "given": "Ivan V",
+        "family": "Reva",
+        "initials": "IV"
+      },
+      {
+        "given": "Ruslan",
+        "family": "Deviatiiarov",
+        "initials": "R",
+        "orcid": "0000-0003-0019-2076",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/1e46ef1241bf4af6bb870d8119be4e27.json"
+        }
+      },
+      {
+        "given": "Kateřina",
+        "family": "Vymazalová",
+        "initials": "K",
+        "orcid": "0000-0001-5613-0777",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/740bbd551561428ebf7ba1419dc2be3c.json"
+        }
+      },
+      {
+        "given": "Seppe",
+        "family": "Goovaerts",
+        "initials": "S",
+        "orcid": "0000-0001-5176-8552",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/1efbfbc6bc1647b9a6814798530af56d.json"
+        }
+      },
+      {
+        "given": "Yuk Kit",
+        "family": "Lor",
+        "initials": "YK"
+      },
+      {
+        "given": "Gonçalo",
+        "family": "Castelo-Branco",
+        "initials": "G",
+        "orcid": "0000-0003-2247-9393",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/10b1a8fb48114340b8e390ca1f9e3321.json"
+        }
+      },
+      {
+        "given": "Peter",
+        "family": "Claes",
+        "initials": "P",
+        "orcid": "0000-0001-9489-9819",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/46079dd389064f4bb06f4534cd32c9e3.json"
+        }
+      },
+      {
+        "given": "Xiaofei",
+        "family": "Li",
+        "initials": "X",
+        "orcid": "0000-0002-9991-7534",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/d90bb6581d134277924377269eef88b9.json"
+        }
+      },
+      {
+        "given": "Oleg",
+        "family": "Gusev",
+        "initials": "O",
+        "orcid": "0000-0002-6203-9758",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/31d4a1b245d449428a6fe219c91cde24.json"
+        }
+      },
+      {
+        "given": "Andrei S",
+        "family": "Chagin",
+        "initials": "AS",
+        "orcid": "0000-0002-2696-5850",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/909bca2fc68645e980a93b99dc150e4c.json"
+        }
+      },
+      {
+        "given": "Erik",
+        "family": "Sundström",
+        "initials": "E",
+        "orcid": "0000-0003-2931-8015",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/594c030b77f348e98805ea71e06c1b4d.json"
+        }
+      },
+      {
+        "given": "Peter V",
+        "family": "Kharchenko",
+        "initials": "PV",
+        "orcid": "0000-0002-6036-5875",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/a67002dec1264bf2865da0017405ee9b.json"
+        }
+      },
+      {
+        "given": "Igor",
+        "family": "Adameyko",
+        "initials": "I",
+        "orcid": "0000-0001-5471-0356",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/346f484a56cb4ad5b866b194ccd44e4f.json"
+        }
+      }
+    ],
+    "journal": {
+      "title": "Nat. Genet.",
+      "volume": null,
+      "issue": null,
+      "issn": "1546-1718",
+      "issn-l": "1061-4036",
+      "pages": null
+    },
+    "labels": {
+      "NGI Short read": "Service",
+      "NGI Single cell": "Service",
+      "NGI Stockholm (Genomics Production)": "Service",
+      "National Genomics Infrastructure": "Service",
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "NGI Spatial omics": null
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/2dc5d9cb04764976a695f1713c6ad85f.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/2dc5d9cb04764976a695f1713c6ad85f"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pii",
+        "key": "10.1038/s41588-026-02748-y"
+      }
+    ],
+    "notes": [],
+    "created": "2026-10-07T12:23:38.421Z",
+    "modified": "2026-10-19T15:18:21.591Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "9ea1e59aa4c74cb18edde8f7e6504850",
+    "doi": "10.1158/2326-6066.CIR-25-1309",
+    "pmid": "42330494",
+    "title": "Cancer-Intrinsic Protein Neddylation Modulates the Intratumoral Immune Landscape to Constrain Immune Checkpoint Blockade Therapy.",
+    "abstract": "The cancer-intrinsic network controlling the response to immune checkpoint blockade therapy remains elusive. Using a published single-cell RNA sequencing (scRNA-seq) dataset from patients with breast cancer, we found that pretherapy mRNA expression of NEDD8, which encodes the regulatory protein essential for neddylation, in cancer cells was negatively associated with T-cell expansion upon pembrolizumab treatment. Genetic ablation of protein neddylation in murine tumors induced a curative response to PD-1 or PD-L1 blockade in mice. Combined analysis of neddylation-deficient murine tumors using scRNA-seq and high-resolution spatial transcriptomics revealed distinct spatial immune co-localization and immune cell signatures. In a high-content phenotypic screen of known compounds, protein neddylation was required for the induction of phenotypic changes by lipid inhibitors and ferroptosis inducers in human breast cancer cells. In accordance, these compounds enhanced the efficacy of PD-1 blockade and protected mice from tumor rechallenge. Altogether, we delineate the unknown functions of protein neddylation on antitumor immunity and provide therapeutic options that can enhance immunotherapy.",
+    "published": "2026-09-02",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Irineos",
+        "family": "Papakyriacou",
+        "initials": "I",
+        "orcid": "0000-0002-0728-0995",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/24950ea421e6422982bb1a36e4827922.json"
+        }
+      },
+      {
+        "given": "Yonglin",
+        "family": "Lu",
+        "initials": "Y",
+        "orcid": "0009-0003-6692-437X",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/9f585825e3fd4f22a675b65f2a517ce5.json"
+        }
+      },
+      {
+        "given": "Malin",
+        "family": "Jarvius",
+        "initials": "M",
+        "orcid": "0000-0002-1565-6155",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/f6b510afc21748adb6b432173c3fdab2.json"
+        }
+      },
+      {
+        "given": "Maris",
+        "family": "Lapins",
+        "initials": "M",
+        "orcid": "0000-0002-0122-6680",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/fba78b2f6a8149659cc3ccbdb3f9f201.json"
+        }
+      },
+      {
+        "given": "Jordi",
+        "family": "Carreras-Puigvert",
+        "initials": "J",
+        "orcid": "0000-0002-7671-3707",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/28ad5f6a1a064e52aca72780adc4bb96.json"
+        }
+      },
+      {
+        "given": "Yumeng",
+        "family": "Mao",
+        "initials": "Y",
+        "orcid": "0000-0001-6142-6628",
+        "researcher": {
+          "href": "https://publications.scilifelab.se/researcher/d1deb3c4a48d402c9f98be90ce96d98d.json"
+        }
+      }
+    ],
+    "journal": {
+      "title": "Cancer Immunol Res",
+      "volume": "14",
+      "issue": "9",
+      "issn": "2326-6074",
+      "issn-l": null,
+      "pages": "1467-1483"
+    },
+    "labels": {
+      "Chemical Biology Consortium Sweden": "Collaborative",
+      "NGI Stockholm (Genomics Production)": "Service",
+      "National Genomics Infrastructure": "Service",
+      "NGI Single cell": "Service",
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "Bioinformatics Support for Computational Resources": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/9ea1e59aa4c74cb18edde8f7e6504850.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/9ea1e59aa4c74cb18edde8f7e6504850"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13535320"
+      },
+      {
+        "db": "pii",
+        "key": "786086"
+      }
+    ],
+    "notes": [],
+    "created": "2026-09-08T15:02:26.109Z",
+    "modified": "2026-12-03T13:02:28.578Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
+    "iuid": "201bfa2897fc4bbebdb6dd723acec680",
+    "doi": "10.1038/s41598-026-63764-w",
+    "pmid": "42533084",
+    "title": "Transcriptomic and RNAi-mediated antiviral response to Kamiti River virus infection in Aedes albopictus U4.4 cells.",
+    "abstract": "Mosquitoes transmit arboviruses that represent major global public health challenges. Increasing insecticide resistance and absence of effective antiviral therapies underscore the need for novel vector control strategies. Insect-specific viruses have emerged as candidates for biological control, however, the cellular mechanisms underlying their interactions with mosquito hosts remain poorly understood. Here, we examined the immune response of Aedes albopictus U4.4 cells to Kamiti River virus (KRV) infection, an insect-specific flavivirus. Cells were infected with KRV, and transcriptomic and small RNA profiles were analyzed at 24, 48 and 72 h post-infection. KRV infection induced production of virus-derived small interfering RNAs (vsiRNAs) and virus-derived PIWI-interacting RNA (vpiRNAs) from 24 to 72 h. The vsiRNAs predominantly mapped to the 3' untranslated region of the KRV genome, whereas vpiRNAs formed distinct hotspots in regions encoding the NS1, NS3, NS4A/B and NS5 proteins. Transcriptomic analysis revealed upregulation of genes associated with the humoral immune response, including defensin, cecropin, and glutathione S-transferase, and downregulation of Toll-like receptors and ecdysone-induced transcripts at later stages of infection. These gene expression patterns suggest an early activation followed by suppression of key immune signaling pathways. Collectively, the findings indicate that KRV leads to coordinated modulation of antiviral RNAi and host transcriptional responses, consistent with a balanced, commensal-like interaction in mosquito cells.",
+    "published": "2026-07-31",
+    "type": "journal article",
+    "authors": [
+      {
+        "given": "Pontus",
+        "family": "Öhlund",
+        "initials": "P"
+      },
+      {
+        "given": "Marlene Cavaleiro",
+        "family": "Pinto",
+        "initials": "MC"
+      },
+      {
+        "given": "Anne-Lie",
+        "family": "Blomström",
+        "initials": "AL"
+      }
+    ],
+    "journal": {
+      "title": "Sci Rep",
+      "volume": "16",
+      "issue": "1",
+      "issn": "2045-2322",
+      "issn-l": "2045-2322"
+    },
+    "labels": {
+      "NGI Stockholm (Genomics Production)": "Service",
+      "NGI Short read": "Service",
+      "NGI Stockholm (Genomics Applications)": "Service",
+      "National Genomics Infrastructure": "Service"
+    },
+    "links": {
+      "self": {
+        "href": "https://publications.scilifelab.se/publication/201bfa2897fc4bbebdb6dd723acec680.json"
+      },
+      "display": {
+        "href": "https://publications.scilifelab.se/publication/201bfa2897fc4bbebdb6dd723acec680"
+      }
+    },
+    "xrefs": [
+      {
+        "db": "pmc",
+        "key": "PMC13424557"
+      },
+      {
+        "db": "pii",
+        "key": "10.1038/s41598-026-63764-w"
+      },
+      {
+        "db": "BioProject",
+        "key": "PRJNA870316"
+      },
+      {
+        "db": "BioProject",
+        "key": "PRJNA141589"
+      },
+      {
+        "db": "BioProject",
+        "key": "PRJNA786637"
+      }
+    ],
+    "notes": [],
+    "created": "2026-08-26T12:45:34.534Z",
+    "modified": "2026-08-26T12:45:34.538Z",
+    "is_collab": false,
+    "is_tech_dev": false
+  },
+  {
+    "entity": "publication",
     "iuid": "6f6a5bd19f4d4a459ee0ff3a82fc3eef",
     "doi": "10.3390/life16060874",
     "pmid": "42355402",
@@ -1869,103 +2674,6 @@
   },
   {
     "entity": "publication",
-    "iuid": "c7ecb533dec64fa98f27357ccfb28149",
-    "doi": "10.1172/jci.insight.199206",
-    "pmid": "42709494",
-    "title": "Previous malaria exposure attenuates monocyte-driven inflammation and correlates with modulation of the B cell response.",
-    "abstract": "Clinical immunity to malaria develops after repeated malaria episodes. In this process, the inflammatory response is modulated to respond less vigorously upon reinfection. Monocytes are a major source of proinflammatory mediators during blood-stage infection and are known to adapt to repeated pathogen exposure. Here, we investigated the effect of previous malaria exposure on monocytes during blood-stage malaria by comparing the response in previously exposed and primary infected individuals. We observed reduced levels of several proinflammatory chemokines in previously exposed individuals, linked to changes in monocytes. Similarly, BAFF levels were lower in these individuals and associated with modulation of monocyte and dendritic cells. This affected the BAFF/BAFF-R axis, crucial for B cell responses, correlating with increasing parasite-specific antibody levels. Collectively, we present insights into how previous malaria exposure shapes monocyte responses during acute malaria and how these, in turn, correlate with modulation of the B cell compartment and humoral immune response.",
-    "published": "2026-10-22",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Maximilian Julius",
-        "family": "Lautenbach",
-        "initials": "MJ"
-      },
-      {
-        "given": "Pengjun",
-        "family": "Xi",
-        "initials": "P"
-      },
-      {
-        "given": "Linn",
-        "family": "Kleberg",
-        "initials": "L"
-      },
-      {
-        "given": "Alan-Dine",
-        "family": "Courey-Ghaouzi",
-        "initials": "A"
-      },
-      {
-        "given": "Maia Serene",
-        "family": "Gower",
-        "initials": "MS"
-      },
-      {
-        "given": "Carolina",
-        "family": "Sousa Silva",
-        "initials": "C"
-      },
-      {
-        "given": "Felicia",
-        "family": "Chammas",
-        "initials": "F"
-      },
-      {
-        "given": "Anna",
-        "family": "Färnert",
-        "initials": "A"
-      },
-      {
-        "given": "Christopher",
-        "family": "Sundling",
-        "initials": "C"
-      }
-    ],
-    "journal": {
-      "title": "JCI Insight",
-      "volume": "11",
-      "issue": "20",
-      "issn": "2379-3708",
-      "issn-l": "2379-3708",
-      "pages": null
-    },
-    "labels": {
-      "NGI Stockholm (Genomics Production)": "Service",
-      "National Genomics Infrastructure": "Service",
-      "NGI Single cell": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service",
-      "Affinity Proteomics Uppsala": "Service",
-      "NGI Proteomics": "Service",
-      "NGI Uppsala (SNP&SEQ Technology Platform)": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/c7ecb533dec64fa98f27357ccfb28149"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pmc",
-        "key": "PMC13726556"
-      },
-      {
-        "db": "pii",
-        "key": "199206"
-      }
-    ],
-    "notes": [],
-    "created": "2026-10-13T09:05:24.801Z",
-    "modified": "2026-11-29T15:04:09.524Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
     "iuid": "e417f3206b4c4195822b992607fddabd",
     "doi": "10.1038/s41380-026-03644-x",
     "pmid": "42141080",
@@ -2029,428 +2737,6 @@
     "notes": [],
     "created": "2026-10-14T12:25:45.212Z",
     "modified": "2026-10-14T12:25:45.331Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "2dc5d9cb04764976a695f1713c6ad85f",
-    "doi": "10.1038/s41588-026-02748-y",
-    "pmid": "42786296",
-    "title": "Atlas of cell types and regulatory elements underlying human facial diversity.",
-    "abstract": "Human genetic diversity generates an astonishing variety of facial shapes, and craniofacial anomalies rank among the most common birth defects. Identifying the cellular mechanisms that mediate the genome's influence on facial variation remains a challenge. Here we created a multimodal facial atlas across embryonic weeks 6-11, providing single-cell transcriptomics, chromatin accessibility and spatial transcriptomics, all at single-cell resolution. We characterized 56 cell states, mapping mesenchymal subtypes and their gene-enhancer cis-regulatory landscapes in space and time. Gene expression associations with facial traits were strongest in early mesenchymal progenitor cells, gradually becoming more region restricted. Autocorrelation analysis revealed patterning genes that define spatial neighborhoods of mesenchyme, potentially explaining trait specificity of their nearby variants. Enhancers of key pathology-related genes were found to be likely vehicles for generating facial variation in modern human populations. One such enhancer, linked to PAX1 expression, appears to be important for normal skeletal development in mice. Finally, facial effects inferred from the genome-wide association study, cell signaling interaction analysis and validation in mice revealed that peripheral nerves fine-tune maxilla shape during embryonic development. Together, these data offer new insights into the mechanisms underlying human phenotypic individuality and yield a multimodal atlas useful for studying craniofacial development and abnormalities.",
-    "published": "2026-09-24",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Alek G",
-        "family": "Erickson",
-        "initials": "AG",
-        "orcid": "0000-0001-7110-9386",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/0fcd4f91a2fa4847a1d81bb5be2b1da9.json"
-        }
-      },
-      {
-        "given": "Yaakov",
-        "family": "Gershtein",
-        "initials": "Y"
-      },
-      {
-        "given": "Rozalina",
-        "family": "Galimullina",
-        "initials": "R",
-        "orcid": "0009-0007-9937-3622",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/edd81c9e93f4420d99bdba96db9a1986.json"
-        }
-      },
-      {
-        "given": "Felix",
-        "family": "Waern",
-        "initials": "F",
-        "orcid": "0009-0004-9628-4868",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/0daa735c8784430dada8b3401aee3377.json"
-        }
-      },
-      {
-        "given": "Tonyak",
-        "family": "Riba",
-        "initials": "T"
-      },
-      {
-        "given": "Markéta",
-        "family": "Kaiser",
-        "initials": "M",
-        "orcid": "0000-0002-5200-7365",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/ad2bf55bfa2240458ad9a4d73fe9baff.json"
-        }
-      },
-      {
-        "given": "Daniela",
-        "family": "Schnyder",
-        "initials": "D",
-        "orcid": "0000-0002-9594-3823",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/d0c9aa863b224ffda812d2d050830f35.json"
-        }
-      },
-      {
-        "given": "Lei",
-        "family": "Li",
-        "initials": "L"
-      },
-      {
-        "given": "Nikita",
-        "family": "Vaulin",
-        "initials": "N",
-        "orcid": "0009-0002-3570-4385",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/2a6d2ea5ceed4d69804682a04ac2baad.json"
-        }
-      },
-      {
-        "given": "Saga",
-        "family": "Samuelsson",
-        "initials": "S"
-      },
-      {
-        "given": "Aliia",
-        "family": "Murtazina",
-        "initials": "A"
-      },
-      {
-        "given": "Sergey",
-        "family": "Isaev",
-        "initials": "S",
-        "orcid": "0000-0002-0404-9261",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/38edf29746f8482d96f99cecb248dea4.json"
-        }
-      },
-      {
-        "given": "Thibault",
-        "family": "Bouderlique",
-        "initials": "T",
-        "orcid": "0000-0002-3926-990X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/95261ae9454044129590906f1f686bc0.json"
-        }
-      },
-      {
-        "given": "Viktoria",
-        "family": "Parobkova",
-        "initials": "V",
-        "orcid": "0009-0004-7996-8328",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/de946ea6668f4a12bc3c363c8b5204c1.json"
-        }
-      },
-      {
-        "given": "Hugo",
-        "family": "Zeberg",
-        "initials": "H",
-        "orcid": "0000-0001-7118-1249",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/090e842ed8ff4cf2a3fe5f8e58118e58.json"
-        }
-      },
-      {
-        "given": "Tomáš",
-        "family": "Zikmund",
-        "initials": "T",
-        "orcid": "0000-0003-2948-5198",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/7648df9d2584437d8388fab4a130d4eb.json"
-        }
-      },
-      {
-        "given": "Jozef",
-        "family": "Kaiser",
-        "initials": "J",
-        "orcid": "0000-0002-7397-125X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/98b611052bed483eb58f6ac51b35e003.json"
-        }
-      },
-      {
-        "given": "Kaj",
-        "family": "Fried",
-        "initials": "K",
-        "orcid": "0000-0002-9997-7078",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/b46eaae026524ee6b9b589f12846b458.json"
-        }
-      },
-      {
-        "given": "Elena I",
-        "family": "Shagimardanova",
-        "initials": "EI"
-      },
-      {
-        "given": "Leyla",
-        "family": "Shigapova",
-        "initials": "L",
-        "orcid": "0000-0001-6292-6560",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/ddc528358eab42f8bdf32143401bde8f.json"
-        }
-      },
-      {
-        "given": "Guzel R",
-        "family": "Gazizova",
-        "initials": "GR"
-      },
-      {
-        "given": "Ivan V",
-        "family": "Reva",
-        "initials": "IV"
-      },
-      {
-        "given": "Ruslan",
-        "family": "Deviatiiarov",
-        "initials": "R",
-        "orcid": "0000-0003-0019-2076",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/1e46ef1241bf4af6bb870d8119be4e27.json"
-        }
-      },
-      {
-        "given": "Kateřina",
-        "family": "Vymazalová",
-        "initials": "K",
-        "orcid": "0000-0001-5613-0777",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/740bbd551561428ebf7ba1419dc2be3c.json"
-        }
-      },
-      {
-        "given": "Seppe",
-        "family": "Goovaerts",
-        "initials": "S",
-        "orcid": "0000-0001-5176-8552",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/1efbfbc6bc1647b9a6814798530af56d.json"
-        }
-      },
-      {
-        "given": "Yuk Kit",
-        "family": "Lor",
-        "initials": "YK"
-      },
-      {
-        "given": "Gonçalo",
-        "family": "Castelo-Branco",
-        "initials": "G",
-        "orcid": "0000-0003-2247-9393",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/10b1a8fb48114340b8e390ca1f9e3321.json"
-        }
-      },
-      {
-        "given": "Peter",
-        "family": "Claes",
-        "initials": "P",
-        "orcid": "0000-0001-9489-9819",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/46079dd389064f4bb06f4534cd32c9e3.json"
-        }
-      },
-      {
-        "given": "Xiaofei",
-        "family": "Li",
-        "initials": "X",
-        "orcid": "0000-0002-9991-7534",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/d90bb6581d134277924377269eef88b9.json"
-        }
-      },
-      {
-        "given": "Oleg",
-        "family": "Gusev",
-        "initials": "O",
-        "orcid": "0000-0002-6203-9758",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/31d4a1b245d449428a6fe219c91cde24.json"
-        }
-      },
-      {
-        "given": "Andrei S",
-        "family": "Chagin",
-        "initials": "AS",
-        "orcid": "0000-0002-2696-5850",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/909bca2fc68645e980a93b99dc150e4c.json"
-        }
-      },
-      {
-        "given": "Erik",
-        "family": "Sundström",
-        "initials": "E",
-        "orcid": "0000-0003-2931-8015",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/594c030b77f348e98805ea71e06c1b4d.json"
-        }
-      },
-      {
-        "given": "Peter V",
-        "family": "Kharchenko",
-        "initials": "PV",
-        "orcid": "0000-0002-6036-5875",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/a67002dec1264bf2865da0017405ee9b.json"
-        }
-      },
-      {
-        "given": "Igor",
-        "family": "Adameyko",
-        "initials": "I",
-        "orcid": "0000-0001-5471-0356",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/346f484a56cb4ad5b866b194ccd44e4f.json"
-        }
-      }
-    ],
-    "journal": {
-      "title": "Nat. Genet.",
-      "volume": null,
-      "issue": null,
-      "issn": "1546-1718",
-      "issn-l": "1061-4036",
-      "pages": null
-    },
-    "labels": {
-      "NGI Short read": "Service",
-      "NGI Single cell": "Service",
-      "NGI Stockholm (Genomics Production)": "Service",
-      "National Genomics Infrastructure": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service",
-      "NGI Spatial omics": null
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/2dc5d9cb04764976a695f1713c6ad85f.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/2dc5d9cb04764976a695f1713c6ad85f"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pii",
-        "key": "10.1038/s41588-026-02748-y"
-      }
-    ],
-    "notes": [],
-    "created": "2026-10-07T12:23:38.421Z",
-    "modified": "2026-10-19T15:18:21.591Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "9ea1e59aa4c74cb18edde8f7e6504850",
-    "doi": "10.1158/2326-6066.CIR-25-1309",
-    "pmid": "42330494",
-    "title": "Cancer-Intrinsic Protein Neddylation Modulates the Intratumoral Immune Landscape to Constrain Immune Checkpoint Blockade Therapy.",
-    "abstract": "The cancer-intrinsic network controlling the response to immune checkpoint blockade therapy remains elusive. Using a published single-cell RNA sequencing (scRNA-seq) dataset from patients with breast cancer, we found that pretherapy mRNA expression of NEDD8, which encodes the regulatory protein essential for neddylation, in cancer cells was negatively associated with T-cell expansion upon pembrolizumab treatment. Genetic ablation of protein neddylation in murine tumors induced a curative response to PD-1 or PD-L1 blockade in mice. Combined analysis of neddylation-deficient murine tumors using scRNA-seq and high-resolution spatial transcriptomics revealed distinct spatial immune co-localization and immune cell signatures. In a high-content phenotypic screen of known compounds, protein neddylation was required for the induction of phenotypic changes by lipid inhibitors and ferroptosis inducers in human breast cancer cells. In accordance, these compounds enhanced the efficacy of PD-1 blockade and protected mice from tumor rechallenge. Altogether, we delineate the unknown functions of protein neddylation on antitumor immunity and provide therapeutic options that can enhance immunotherapy.",
-    "published": "2026-09-02",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Irineos",
-        "family": "Papakyriacou",
-        "initials": "I",
-        "orcid": "0000-0002-0728-0995",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/24950ea421e6422982bb1a36e4827922.json"
-        }
-      },
-      {
-        "given": "Yonglin",
-        "family": "Lu",
-        "initials": "Y",
-        "orcid": "0009-0003-6692-437X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/9f585825e3fd4f22a675b65f2a517ce5.json"
-        }
-      },
-      {
-        "given": "Malin",
-        "family": "Jarvius",
-        "initials": "M",
-        "orcid": "0000-0002-1565-6155",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/f6b510afc21748adb6b432173c3fdab2.json"
-        }
-      },
-      {
-        "given": "Maris",
-        "family": "Lapins",
-        "initials": "M",
-        "orcid": "0000-0002-0122-6680",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/fba78b2f6a8149659cc3ccbdb3f9f201.json"
-        }
-      },
-      {
-        "given": "Jordi",
-        "family": "Carreras-Puigvert",
-        "initials": "J",
-        "orcid": "0000-0002-7671-3707",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/28ad5f6a1a064e52aca72780adc4bb96.json"
-        }
-      },
-      {
-        "given": "Yumeng",
-        "family": "Mao",
-        "initials": "Y",
-        "orcid": "0000-0001-6142-6628",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/d1deb3c4a48d402c9f98be90ce96d98d.json"
-        }
-      }
-    ],
-    "journal": {
-      "title": "Cancer Immunol Res",
-      "volume": "14",
-      "issue": "9",
-      "issn": "2326-6074",
-      "issn-l": null,
-      "pages": "1467-1483"
-    },
-    "labels": {
-      "Chemical Biology Consortium Sweden": "Collaborative",
-      "NGI Stockholm (Genomics Production)": "Service",
-      "National Genomics Infrastructure": "Service",
-      "NGI Single cell": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service",
-      "Bioinformatics Support for Computational Resources": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/9ea1e59aa4c74cb18edde8f7e6504850.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/9ea1e59aa4c74cb18edde8f7e6504850"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pmc",
-        "key": "PMC13535320"
-      },
-      {
-        "db": "pii",
-        "key": "786086"
-      }
-    ],
-    "notes": [],
-    "created": "2026-09-08T15:02:26.109Z",
-    "modified": "2026-11-30T10:22:48.125Z",
     "is_collab": false,
     "is_tech_dev": false
   },
@@ -2802,295 +3088,6 @@
     "notes": [],
     "created": "2026-08-26T11:17:22.932Z",
     "modified": "2026-11-30T10:23:22.808Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "201bfa2897fc4bbebdb6dd723acec680",
-    "doi": "10.1038/s41598-026-63764-w",
-    "pmid": "42533084",
-    "title": "Transcriptomic and RNAi-mediated antiviral response to Kamiti River virus infection in Aedes albopictus U4.4 cells.",
-    "abstract": "Mosquitoes transmit arboviruses that represent major global public health challenges. Increasing insecticide resistance and absence of effective antiviral therapies underscore the need for novel vector control strategies. Insect-specific viruses have emerged as candidates for biological control, however, the cellular mechanisms underlying their interactions with mosquito hosts remain poorly understood. Here, we examined the immune response of Aedes albopictus U4.4 cells to Kamiti River virus (KRV) infection, an insect-specific flavivirus. Cells were infected with KRV, and transcriptomic and small RNA profiles were analyzed at 24, 48 and 72 h post-infection. KRV infection induced production of virus-derived small interfering RNAs (vsiRNAs) and virus-derived PIWI-interacting RNA (vpiRNAs) from 24 to 72 h. The vsiRNAs predominantly mapped to the 3' untranslated region of the KRV genome, whereas vpiRNAs formed distinct hotspots in regions encoding the NS1, NS3, NS4A/B and NS5 proteins. Transcriptomic analysis revealed upregulation of genes associated with the humoral immune response, including defensin, cecropin, and glutathione S-transferase, and downregulation of Toll-like receptors and ecdysone-induced transcripts at later stages of infection. These gene expression patterns suggest an early activation followed by suppression of key immune signaling pathways. Collectively, the findings indicate that KRV leads to coordinated modulation of antiviral RNAi and host transcriptional responses, consistent with a balanced, commensal-like interaction in mosquito cells.",
-    "published": "2026-07-31",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Pontus",
-        "family": "Öhlund",
-        "initials": "P"
-      },
-      {
-        "given": "Marlene Cavaleiro",
-        "family": "Pinto",
-        "initials": "MC"
-      },
-      {
-        "given": "Anne-Lie",
-        "family": "Blomström",
-        "initials": "AL"
-      }
-    ],
-    "journal": {
-      "title": "Sci Rep",
-      "volume": "16",
-      "issue": "1",
-      "issn": "2045-2322",
-      "issn-l": "2045-2322"
-    },
-    "labels": {
-      "NGI Stockholm (Genomics Production)": "Service",
-      "NGI Short read": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service",
-      "National Genomics Infrastructure": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/201bfa2897fc4bbebdb6dd723acec680.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/201bfa2897fc4bbebdb6dd723acec680"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pmc",
-        "key": "PMC13424557"
-      },
-      {
-        "db": "pii",
-        "key": "10.1038/s41598-026-63764-w"
-      },
-      {
-        "db": "BioProject",
-        "key": "PRJNA870316"
-      },
-      {
-        "db": "BioProject",
-        "key": "PRJNA141589"
-      },
-      {
-        "db": "BioProject",
-        "key": "PRJNA786637"
-      }
-    ],
-    "notes": [],
-    "created": "2026-08-26T12:45:34.534Z",
-    "modified": "2026-08-26T12:45:34.538Z",
-    "is_collab": false,
-    "is_tech_dev": false
-  },
-  {
-    "entity": "publication",
-    "iuid": "36ac6e2c75c94614be34596a62cdedbf",
-    "doi": "10.1128/mbio.00205-26",
-    "pmid": "42307252",
-    "title": "Phylogeny-aware comparative genomics of Vibrio vulnificus links genetic traits to pathogenicity.",
-    "abstract": "Vibrio vulnificus, a coastal marine bacterium and opportunistic pathogen, poses increasing health risks due to rising sea water temperatures. While it harbors diverse virulence factors, its disease mechanisms remain poorly understood. To address this, we sequenced 82 environmental isolates from the Baltic Sea and combined them with 325 published genomes (clinical and environmental) for comparative analysis. Phylogenetic reconstruction revealed four major lineages, with Baltic strains restricted to L2 and L4. Clinical and environmental strains were found across all lineages, suggesting phylogeny reflects environmental adaptation more than pathogenicity. Using our newly developed PhyloBOTL pipeline, we identified 128 orthologs enriched in clinical isolates, grouped into 36 co-localization clusters. These include both known and novel virulence candidates, such as chaperone-usher pili, type VI secretion effectors, and spermidine synthases. Some clusters showed convergent loss across clades, implying niche-specific evolution. We also designed PCR primers targeting these genes to aid in the surveillance of pathogenic V. vulnificus strains.IMPORTANCEVibrio vulnificus is a naturally occurring marine bacterium that can cause life-threatening infections, with incidence increasing as coastal waters warm due to climate change. Determining which environmental strains pose the greatest risk remains a major challenge for public health surveillance. By analyzing hundreds of genomes from globally distributed strains, including extensive sampling from the rapidly warming Baltic Sea, this study shows that pathogenic potential is not restricted to specific evolutionary lineages but is instead associated with distinct sets of genes enriched in clinical strains. To support pathogen detection, we developed PCR primers targeting a subset of these clinically associated genes. Together, these findings provide new insight into the molecular basis of V. vulnificus infections and offer practical tools for improved detection, monitoring, and risk assessment of harmful strains in coastal waters and seafood under ongoing climate change.",
-    "published": "2026-07-08",
-    "type": "journal article",
-    "authors": [
-      {
-        "given": "Luis F",
-        "family": "Delgado",
-        "initials": "LF",
-        "orcid": "0000-0001-7850-5285",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/c90912060686401482b1079bd8251e60.json"
-        }
-      },
-      {
-        "given": "David J",
-        "family": "Riedinger",
-        "initials": "DJ",
-        "orcid": "0009-0002-0221-6772",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/44aad5ff755241a7b9f8e2c29fa19b8a.json"
-        }
-      },
-      {
-        "given": "Víctor",
-        "family": "Fernández-Juárez",
-        "initials": "V",
-        "orcid": "0000-0002-8090-5154",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/a29935a6fb20407c803cbb6b555573b6.json"
-        }
-      },
-      {
-        "given": "Daniel P R",
-        "family": "Herlemann",
-        "initials": "DPR",
-        "orcid": "0000-0002-8100-4649",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/2a0dc17e46354d5f99250e559b82befe.json"
-        }
-      },
-      {
-        "given": "Christian",
-        "family": "Pansch",
-        "initials": "C",
-        "orcid": "0000-0001-8442-4502",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/50129df0120e441081efa1a9649ffbd5.json"
-        }
-      },
-      {
-        "given": "Marija",
-        "family": "Kataržytė",
-        "initials": "M",
-        "orcid": "0000-0001-7751-3187",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/b652cb5aacc348e0a9a8bb16cfbf83fd.json"
-        }
-      },
-      {
-        "given": "Greta",
-        "family": "Gyraitė",
-        "initials": "G",
-        "orcid": "0000-0002-7079-7997",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/e9fa8139fbc64e7e990587ca8e5f6d52.json"
-        }
-      },
-      {
-        "given": "Jens",
-        "family": "Hulterström",
-        "initials": "J",
-        "orcid": "0009-0006-1146-2827",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/1744cf0e964d4971acc5896e9b218071.json"
-        }
-      },
-      {
-        "given": "Thorsten B H",
-        "family": "Reusch",
-        "initials": "TBH",
-        "orcid": "0000-0002-8961-4337",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/39b27965acd74a7a95e97b77abee769d.json"
-        }
-      },
-      {
-        "given": "Marcin",
-        "family": "Rakowski",
-        "initials": "M",
-        "orcid": "0000-0002-7943-8851",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/f5f532d3f38142478ad0166578ca662b.json"
-        }
-      },
-      {
-        "given": "Kasia",
-        "family": "Piwosz",
-        "initials": "K",
-        "orcid": "0000-0002-3248-3364",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/69c75bc4dc65411b9afe81b06a9398fa.json"
-        }
-      },
-      {
-        "given": "Adam",
-        "family": "Woźniczka",
-        "initials": "A"
-      },
-      {
-        "given": "Heike",
-        "family": "Benterbusch-Brockmöller",
-        "initials": "H"
-      },
-      {
-        "given": "Theodor",
-        "family": "Sperlea",
-        "initials": "T",
-        "orcid": "0000-0003-4307-2963",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/0e0963de222d42eb915c9d5b47c7a1f7.json"
-        }
-      },
-      {
-        "given": "Susann",
-        "family": "Dupke",
-        "initials": "S",
-        "orcid": "0009-0001-0639-208X",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/4f6184e84afc44098c8d0dc2c84b9443.json"
-        }
-      },
-      {
-        "given": "Holger C",
-        "family": "Scholz",
-        "initials": "HC",
-        "orcid": "0000-0001-7224-0458",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/c274e57dfe2a40968e3d9b046e708d26.json"
-        }
-      },
-      {
-        "given": "Sandra",
-        "family": "Kube",
-        "initials": "S"
-      },
-      {
-        "given": "Lasse",
-        "family": "Riemann",
-        "initials": "L",
-        "orcid": "0000-0001-9207-2543",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/9fc561d1d5694c4c9fbc9a05dd741e17.json"
-        }
-      },
-      {
-        "given": "Matthias",
-        "family": "Labrenz",
-        "initials": "M",
-        "orcid": "0000-0003-3452-8631",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/38c42f1aada5411281b2bdc4d2f8e934.json"
-        }
-      },
-      {
-        "given": "Anders F",
-        "family": "Andersson",
-        "initials": "AF",
-        "orcid": "0000-0002-3627-6899",
-        "researcher": {
-          "href": "https://publications.scilifelab.se/researcher/caa76ee4438d4b4aad386ba8a90448c2.json"
-        }
-      }
-    ],
-    "journal": {
-      "title": "MBio",
-      "volume": "17",
-      "issue": "7",
-      "issn": "2150-7511",
-      "issn-l": null,
-      "pages": "e0020526"
-    },
-    "labels": {
-      "NGI Stockholm (Genomics Production)": "Service",
-      "NGI Short read": "Service",
-      "National Genomics Infrastructure": "Service",
-      "NGI Stockholm (Genomics Applications)": "Service",
-      "Bioinformatics Support for Computational Resources": "Service"
-    },
-    "links": {
-      "self": {
-        "href": "https://publications.scilifelab.se/publication/36ac6e2c75c94614be34596a62cdedbf.json"
-      },
-      "display": {
-        "href": "https://publications.scilifelab.se/publication/36ac6e2c75c94614be34596a62cdedbf"
-      }
-    },
-    "xrefs": [
-      {
-        "db": "pmc",
-        "key": "PMC13348674"
-      }
-    ],
-    "notes": [],
-    "created": "2026-07-14T17:40:48.791Z",
-    "modified": "2026-11-30T10:24:50.695Z",
     "is_collab": false,
     "is_tech_dev": false
   }
